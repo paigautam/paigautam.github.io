@@ -769,3 +769,12 @@ html[data-theme="dark"] .pub-venue .award {
 .mentoring-list { padding-left: 1.5rem; margin-top: 1rem; }
 .mentoring-list li { padding-left: 0.25rem; margin-bottom: 0.65rem; }
 .mentoring-list strong { font-weight: 500; }
+
+.heisenberg-thumb {
+  background-image: url("images/paper-logos/heisenberg-ot.png");
+  background-size: 200% 100%;
+  background-position: right center;
+  background-repeat: no-repeat;
+  background-color: #ffffff;
+  padding: 0;
+}
