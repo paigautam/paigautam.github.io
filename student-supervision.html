@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Supervision | Gautam Pai</title>
+  <script src="theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <button class="theme-toggle" type="button" aria-label="Toggle theme" aria-pressed="false">
+    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+    </svg>
+    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="12" cy="12" r="4"/>
+      <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+    </svg>
+  </button>
+  <nav>
+    <div class="nav-item">
+      <a class="nav-link" href="index.html">Home</a>
+    </div>
+    <div class="nav-item">
+      <span class="nav-link">
+        Research
+        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+      </span>
+      <div class="dropdown">
+        <a href="research-overview.html">Overview</a>
+        <a href="research-publications.html">Publications</a>
+        <a href="research-publications.html#theses">Theses and Book Chapters</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <details class="teaching-menu">
+        <summary class="nav-link active">
+          Teaching and Supervision
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </summary>
+        <div class="dropdown">
+          <a href="https://people.utwente.nl/g.pai?tab=education" target="_blank" rel="noopener noreferrer">Teaching Overview</a>
+          <a href="student-supervision.html" aria-current="page">Student Supervision</a>
+        </div>
+      </details>
+    </div>
+    <div class="nav-item">
+      <a class="nav-link" href="https://people.utwente.nl/g.pai?tab=contact" target="_blank">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main class="supervision-main">
+  <h1>Student Supervision</h1>
+  <p class="supervision-intro">Theses completed by students I have supervised at the University of Twente.</p>
+  <section class="supervision-section" aria-labelledby="master-theses">
+    <h2 id="master-theses">Master's Theses</h2>
+    <ul class="thesis-list">
+      <li class="thesis-entry">
+        <h3>Ylona van de Kerk</h3>
+        <p class="thesis-meta"><time datetime="2026-10">October 2026</time> &middot; Master's thesis &middot; University of Twente</p>
+        <p>Towards balanced and efficient path selection for flow-based generative models &middot; <a href="https://purl.utwente.nl/essays/111948" target="_blank" rel="noopener noreferrer">View thesis at UT</a></p>
+      </li>
+      <li class="thesis-entry">
+        <h3>Jakub Nail</h3>
+        <p class="thesis-meta"><time datetime="2026-04">April 2026</time> &middot; Master's thesis &middot; University of Twente</p>
+        <p>Manifold-Aligned Coreset Selection for Patch-Based Visual Anomaly Detection &middot; <a href="https://purl.utwente.nl/essays/109744" target="_blank" rel="noopener noreferrer">View thesis at UT</a></p>
+      </li>
+    </ul>
+  </section>
+  <section class="supervision-section" aria-labelledby="bachelor-theses">
+    <h2 id="bachelor-theses">Bachelor's Theses</h2>
+    <ul class="thesis-list">
+      <li class="thesis-entry">
+        <h3>Koen Lugtenberg</h3>
+        <p class="thesis-meta"><time datetime="2026-06">June 2026</time> &middot; Bachelor's thesis &middot; University of Twente</p>
+        <p>Kernel-Based Image Denoising: From Classical Filters to Implicit Neural Feature Kernels &middot; <a href="https://purl.utwente.nl/essays/111247" target="_blank" rel="noopener noreferrer">View thesis at UT</a></p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="supervision-section mentoring-section" aria-labelledby="mentoring-supervision">
+    <h2 id="mentoring-supervision">Previous</h2>
+    <p>In the past I have worked with the following people, typically on their master's or PhD projects, leading to peer-reviewed publications.</p>
+    <ol class="mentoring-list">
+      <li><strong>Andrii Kompanets</strong> &middot; Ph.D. candidate &middot; Built Environment &middot; TU/e &middot; 2024 &middot; <a href="https://www.sciencedirect.com/science/article/pii/S0926580524006320" target="_blank" rel="noopener noreferrer">Loss function inversion for improved crack segmentation in steel bridges using a CNN framework</a></li>
+      <li><strong>Anup Vasu Padaki</strong> &middot; ASML-EngD candidate &middot; TU/e &middot; 2023 &middot; Algorithms Development for Monitoring of Paintings Degradation</li>
+      <li><strong>Tim Kraakman</strong> &middot; Master's student &middot; TU/e &middot; 2023 &middot; <a href="https://research.tue.nl/p/en/studenttheses/on-the-construction-of-classical-and-quantum-pde-based-neural-net" target="_blank" rel="noopener noreferrer">On the Construction of Classical and Quantum PDE-Based Neural Networks</a></li>
+      <li><strong>Romain Dugast</strong> &middot; Master's student &middot; TU/e &middot; 2022 &middot; <a href="https://rduits.win.tue.nl/Romain.pdf" target="_blank" rel="noopener noreferrer">Geometric tracking in SE(2) and PDE-G-CNNs for the classification of arteries and veins</a></li>
+      <li><strong><a href="https://pvnieo.github.io/" target="_blank" rel="noopener noreferrer">Souhaib Attaiki</a></strong> &middot; Ph.D. candidate &middot; LIX &middot; &Eacute;cole Polytechnique &middot; 2021 &middot; <a href="http://www.lix.polytechnique.fr/~maks/papers/DPFM_3DV2021.pdf" target="_blank" rel="noopener noreferrer">DPFM: Deep Partial Functional Maps</a></li>
+      <li><strong><a href="https://sentient07.github.io/" target="_blank" rel="noopener noreferrer">Ramana Sundararaman</a></strong> &middot; Ph.D. candidate &middot; LIX &middot; &Eacute;cole Polytechnique &middot; 2021 &middot; <a href="https://arxiv.org/abs/2203.07694" target="_blank" rel="noopener noreferrer">Implicit Field Supervision for Robust Non-Rigid Shape Matching</a></li>
+      <li><strong>Moshe Lichtenstein</strong> &middot; Master's student &middot; Technion &middot; 2019 &middot; <a href="https://arxiv.org/abs/1903.07973" target="_blank" rel="noopener noreferrer">Deep Eikonal Solvers</a></li>
+      <li><strong><a href="https://yonilc.github.io/" target="_blank" rel="noopener noreferrer">Yoni Choukroun</a></strong> &middot; Master's student &middot; Technion &middot; 2016 &middot; <a href="https://link.springer.com/epdf/10.1007/s10851-018-0822-0?author_access_token=U9myTirpoZHWJnWadVLJAve4RwlQNchNByi7wbcMAY5fH6GgUO0lxW20sRVSWZSIKEjF4x7LYOc9Fh1I2b9lkVMmlhUDcT8143ZsiHSo6fkVX9TyXORLAR9JkgJV67X4K7fTyA3PxxvgdXb7sUG_rQ%3D%3D" target="_blank" rel="noopener noreferrer">Sparse Approximation of 3D Meshes using the Spectral Geometry of the Hamiltonian Operator</a></li>
+    </ol>
+  </section>
+</main>
+
+<footer>
+  &copy; 2025 Gautam Pai &nbsp;·&nbsp; University of Twente &nbsp;·&nbsp;
+  <a href="https://github.com/paigautam" target="_blank">GitHub</a>
+</footer>
+
+</body>
+</html>

@@ -165,6 +165,21 @@ nav {
 
 .dropdown a:hover { background: var(--bg); text-decoration: none; }
 
+.teaching-menu > summary { list-style: none; }
+.teaching-menu > summary::-webkit-details-marker { display: none; }
+.nav-item .teaching-menu:not([open]) .dropdown { display: none; }
+.teaching-menu[open] .dropdown { display: block; }
+.teaching-menu[open] .chevron { transform: rotate(180deg); }
+.teaching-menu > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.supervision-intro { color: var(--muted); margin-bottom: 2rem; }
+.supervision-section { margin-top: 2rem; }
+.supervision-section h2 { font-family: var(--heading); font-weight: 500; margin-bottom: 0.5rem; }
+.thesis-list { list-style: none; }
+.thesis-entry { padding: 1.25rem 0; border-top: 1px solid var(--border); }
+.thesis-entry h3 { font-family: var(--heading); font-size: 1.15rem; font-weight: 500; }
+.thesis-meta { color: var(--muted); margin: 0.25rem 0 0.5rem; }
+
 main {
   max-width: 880px;
   margin: 0 auto;
@@ -749,3 +764,8 @@ html[data-theme="dark"] .pub-venue .award {
   .pub-item { grid-template-columns: 1fr; }
   .pub-thumb, .pub-thumb-placeholder { width: 100%; height: 160px; }
 }
+
+.mentoring-section { padding-top: 1.5rem; border-top: 1px solid var(--border); }
+.mentoring-list { padding-left: 1.5rem; margin-top: 1rem; }
+.mentoring-list li { padding-left: 0.25rem; margin-bottom: 0.65rem; }
+.mentoring-list strong { font-weight: 500; }
